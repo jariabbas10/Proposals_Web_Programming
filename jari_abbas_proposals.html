@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Proposals – Jari Abbas</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background-color: #f8f9fa;
+      margin: 40px auto;
+      max-width: 900px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a237e;
+      margin-bottom: 30px;
+    }
+
+    .proposal {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .proposal-header {
+      background-color: #3949ab;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 1.2em;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .proposal-content {
+      display: none;
+      padding: 20px;
+      background: #fff;
+    }
+
+    h2 {
+      color: #283593;
+    }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .arrow {
+      transition: transform 0.3s;
+    }
+
+    .rotate {
+      transform: rotate(90deg);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Project Proposals by Jari Abbas</h1>
+
+  <!-- Proposal 1 -->
+  <div class="proposal">
+    <div class="proposal-header" onclick="toggleContent(this)">
+      <span>Proposal 1: Digital Law Firm Platform</span>
+      <span class="arrow">▶</span>
+    </div>
+    <div class="proposal-content">
+      <h2>Working Title & One-liner</h2>
+      <p><strong>Digital Law Firm:</strong> A web-based platform connecting clients and lawyers through an organized, digital workspace.</p>
+
+      <h2>Problem & Target Audience</h2>
+      <p>Many individuals struggle to find trusted legal professionals quickly, and lawyers lack efficient digital tools to manage client interactions. This platform targets both clients seeking legal help and lawyers looking for a modern way to manage cases online.</p>
+
+      <h2>Core Features (MVP)</h2>
+      <ul>
+        <li>Separate dashboards for clients and lawyers.</li>
+        <li>Client registration and lawyer verification system.</li>
+        <li>Case submission and response tracking.</li>
+        <li>Secure in-app messaging between clients and lawyers.</li>
+        <li>Search and filter lawyers by specialization.</li>
+        <li>Document upload and sharing functionality.</li>
+        <li>Basic appointment booking and scheduling feature.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Proposal 2 -->
+  <div class="proposal">
+    <div class="proposal-header" onclick="toggleContent(this)">
+      <span>Proposal 2: Classified Used Car Web Application</span>
+      <span class="arrow">▶</span>
+    </div>
+    <div class="proposal-content">
+      <h2>Working Title & One-liner</h2>
+      <p><strong>AutoMart:</strong> An online marketplace for users to buy and sell used cars with ease and transparency.</p>
+
+      <h2>Problem & Target Audience</h2>
+      <p>Finding reliable used cars online can be time-consuming and risky due to lack of trust and unclear listings. This platform is designed for both sellers who want to post cars easily and buyers who want to browse verified listings with clear details and photos.</p>
+
+      <h2>Core Features (MVP)</h2>
+      <ul>
+        <li>User registration and login system.</li>
+        <li>Car listing form with details, photos, and price.</li>
+        <li>Search and filter by brand, price, model, and year.</li>
+        <li>Responsive gallery view for browsing listings.</li>
+        <li>Favorites or “Watchlist” functionality.</li>
+        <li>Seller contact via secure in-platform messaging.</li>
+        <li>Admin panel to review and approve listings.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    © Jari Abbas | Web Programming Proposal
+  </footer>
+
+  <script>
+    function toggleContent(element) {
+      const content = element.nextElementSibling;
+      const arrow = element.querySelector('.arrow');
+
+      if (content.classList.contains('active')) {
+        content.classList.remove('active');
+        arrow.classList.remove('rotate');
+      } else {
+        document.querySelectorAll('.proposal-content').forEach(c => c.classList.remove('active'));
+        document.querySelectorAll('.arrow').forEach(a => a.classList.remove('rotate'));
+        content.classList.add('active');
+        arrow.classList.add('rotate');
+      }
+    }
+  </script>
+
+</body>
+</html>
